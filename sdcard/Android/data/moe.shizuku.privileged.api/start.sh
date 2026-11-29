@@ -4,7 +4,7 @@
 
 ## Start Shizuku
 
-Shizuku supports startup in the following three ways.
+Shizuku supporsdcard/Android/data/moe.shizuku.privileged.api/start.shts startup in the following three ways.
 
 ::: tip If you are using GrapheneOS
 
