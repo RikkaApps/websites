@@ -1,4 +1,4 @@
-# Introduction
+# Introductionadb shell sh /storage/emulated/0/Android/data/com.gamekey.mapper/files/scripts/gamekey_activate.sh
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
