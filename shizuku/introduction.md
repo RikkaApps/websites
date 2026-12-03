@@ -1,6 +1,7 @@
 # Introduction
 
-Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
+Shizuku can help normal apps uses system APIs directly with adb/root privileges wit<img width="1080" height="2220" alt="Screenshot_20261124-000851_Chrome" src="https://github.com/user-attachments/assets/00e9dd55-3aec-4eca-ac23-1eb84cfff589" />
+h a Java process started with app_process.
 
 The name Shizuku comes from [a character](https://danbooru.donmai.us/posts/3553474).
 
