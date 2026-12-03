@@ -108,7 +108,6 @@ adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh
 许多厂商对 Android 系统进行了修改，这会造成 Shizuku 无法正常工作。
 
 ### 通过无线调试启动：一直显示“正在搜索配对服务”
-
 请允许 Shizuku 在后台运行。
 
 搜索配对服务需要访问本地网络，许多厂商在应用不可见后立刻禁止应用访问网络。您可以在网络上搜索如何在您的设备上允许应用在后台运行。
