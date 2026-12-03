@@ -1,4 +1,4 @@
-# User manual
+adb shell /data/app/~~THZMaJIbnk6BLNjw6HSB8A==/com.iadb.helper-eiGx6CwXRJSykLn9WWCZJg==/lib/arm64/libappcore.so# User manual
 
 [[toc]]
 
