@@ -12,7 +12,8 @@ System settings - "Security" - "Secure app spawning" may need to be disabled.
 
 [Source](https://github.com/RikkaApps/websites/pull/79#issue-1751837442)
 
-:::
+:::<img width="320" height="180" alt="banner" src="https://github.com/user-attachments/assets/44135e6f-96f9-4bf6-a91c-ed8fad54bf1d" />
+
 
 ### Start with root
 
@@ -58,7 +59,7 @@ See [Android Developer](https://developer.android.com/studio/command-line/adb) f
 
    * [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
    * [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
-   * [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
+   * [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zi)
 
 2. Open the folder, right click to select
 
