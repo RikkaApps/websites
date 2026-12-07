@@ -1,3 +1,4 @@
+https://github.com/RikkaApps/Shizuku/issues/2286
 # User manual
 
 [[toc]]
