@@ -1,10 +1,11 @@
-# User manual
+adb shell /data/app/~~PfH2I0g4e1tV6C0X8gQEWw==/moe.shizuku.privileged.api-JndfZ1RkGDpdzid5yJA9IA==/lib/arm64/libshizuku.so# User manual
 
 [[toc]]
 
 ## Start Shizuku
 
-Shizuku supports startup in the following three ways.
+Shizuku supports startup in the 
+following three ways.
 
 ::: tip If you are using GrapheneOS
 
