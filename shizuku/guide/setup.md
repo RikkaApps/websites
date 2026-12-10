@@ -1,4 +1,4 @@
-# User manual
+adb shell /data/app/~~3VMdEoOL2IUsHkwD5urVFQ==/moe.shizuku.privileged.api-D-uN8lK3rsTucc5W7pvZ1A==/lib/arm64/libshizuku.so# User manual
 
 [[toc]]
 
