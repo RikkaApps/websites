@@ -1,4 +1,4 @@
-# User manual
+hot# User manual
 
 [[toc]]
 
