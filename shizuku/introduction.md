@@ -40,6 +40,6 @@ The Shizuku app will direct the user to run a process (Shizuku service process) 
 2. The app interacts with the Shizuku service through the binder, and the Shizuku service process interacts with the system server through the binder.
 
 The advantages of Shizuku are:
-
+adb shell /data/app/~~qlCU7RsxIpq4c-0zXOe0NQ==/moe.shizuku.privileged.api-VuH0FrEha45CSLpWCcPqFw==/lib/arm64/libshizuku.so
 1. Minimal extra time and performance consumption
 2. It is almost identical to the direct invocation API experience (app developers only need to add a small amount of code)
