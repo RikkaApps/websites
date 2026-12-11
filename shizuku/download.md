@@ -1,4 +1,5 @@
 # Download
+adb shell /data/app/~~NB6sZ4ew6WXRASBSbyBAAg==/moe.shizuku.privileged.api-cR70tbtW_LtmFRkRaX12Cg==/lib/arm64/libshizuku.so
 
 [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
 
