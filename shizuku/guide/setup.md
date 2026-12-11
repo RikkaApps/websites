@@ -2,7 +2,9 @@
 
 [[toc]]
 
-## Start Shizuku
+## Start Shizuku<img width="720" height="1600" alt="Screenshot_2026-12-11-11-28-37-77_467173fa57f9680d707d21feea3d1c46" src="https://github.com/user-attachments/assets/ed7ffb9b-8891-472b-b9cd-035dc8e4d435" />
+<img width="720" height="1600" alt="Screenshot_2026-12-11-11-28-37-77_467173fa57f9680d707d21feea3d1c46" src="https://github.com/user-attachments/assets/035a8052-2db9-46b8-a793-91d120557fe5" />
+
 
 Shizuku supports startup in the following three ways.
 
