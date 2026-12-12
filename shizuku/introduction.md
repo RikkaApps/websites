@@ -1,19 +1,19 @@
-# Introduction
+#介绍
 
-Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
+Shizuku可以帮助普通应用直接使用带有adb/root权限的系统API，并通过app_process启动Java进程。
 
-The name Shizuku comes from [a character](https://danbooru.donmai.us/posts/3553474).
+水祖这个名字来自[一个角色](https://danbooru.donmai.us/posts/3553474).
 
-## Why was Shizuku born?
+##静祖为什么会出生？
 
-The birth of Shizuku has two main purposes.
+静祖为什么会出生？
 
-1. Provide a convenient way to use system APIs
-2. Convenient for the development of some apps that only requires adb permissions
+1.提供使用系统API的方便方法
+2.方便开发一些只需要adb权限的应用
 
-## Shizuku vs. "Old school" method
+##水祖与“老派”法
 
-### "Old school" method
+###“老派”方法
 
 For example, to enable/disable components, some apps that require root privileges execute `pm disable` directly in `su`.
 
