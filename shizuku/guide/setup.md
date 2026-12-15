@@ -1,6 +1,17 @@
 # User manual
 
-[[toc]]
+[[toc]]Starting with wireless adb in port 37715...
+
+info: starter begin
+info: killing old process...
+info: killed 24018 (shizuku_server)
+info: use apk path from argv
+info: apk path is /data/app/~~nhUaBNkp_d8dxY9puALkgA==/moe.shizuku.privileged.api-7WFdLBG-T22ZhJPB6UNmcw==/base.apk
+info: starting server...
+info: shizuku_server pid is 24058
+info: shizuku_starter exit with 0
+
+Waiting for service...
 
 ## Start Shizuku
 
