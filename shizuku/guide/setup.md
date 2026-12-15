@@ -1,9 +1,12 @@
+
+emoji ip
+
 # User manual
 
 [[toc]]
 
 ## Start Shizuku
-
+v
 Shizuku supports startup in the following three ways.
 
 ::: tip If you are using GrapheneOS
