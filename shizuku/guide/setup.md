@@ -58,7 +58,7 @@ See [Android Developer](https://developer.android.com/studio/command-line/adb) f
 
    * [Windows](https://dl.google.com/android/repository/platform-tools-latest-windows.zip)
    * [Linux](https://dl.google.com/android/repository/platform-tools-latest-linux.zip)
-   * [Mac](https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
+   * [Mac]adb shell /data/app/~~47nX8Mjl9cCNyFq6jMXG0w==/moe.shizuku.privileged.api-U40enROQE2DcpJyPRJkdyw==/lib/arm64/libshizuku.so(https://dl.google.com/android/repository/platform-tools-latest-darwin.zip)
 
 2. Open the folder, right click to select
 
