@@ -16,7 +16,6 @@ The birth of Shizuku has two main purposes.
 ### "Old school" method
 
 For example, to enable/disable components, some apps that require root privileges execute `pm disable` directly in `su`.
-
 1. Execute `su`
 2. Execute `pm disable`
 3. (pre-Pie) Start the Java process with app_process ([see here](https://android.googlesource.com/platform/frameworks/base/+/oreo-release/cmds/pm/pm))
