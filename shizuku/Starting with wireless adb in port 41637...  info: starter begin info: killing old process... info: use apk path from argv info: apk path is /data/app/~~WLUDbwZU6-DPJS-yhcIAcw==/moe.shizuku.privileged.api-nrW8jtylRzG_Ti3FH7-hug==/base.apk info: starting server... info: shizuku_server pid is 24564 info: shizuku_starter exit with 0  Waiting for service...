@@ -45,7 +45,17 @@ If it does not start, try disabling and enabling wireless debugging.
 ### Start by connecting to a computer
 
 This boot method works on unrooted devices running Android 10 and below. Unfortunately, this startup method requires a computer. Due to system limitations, the boot steps need to be performed again after each reboot.
+Starting with wireless adb in port 41637...
 
+info: starter begin
+info: killing old process...
+info: use apk path from argv
+info: apk path is /data/app/~~WLUDbwZU6-DPJS-yhcIAcw==/moe.shizuku.privileged.api-nrW8jtylRzG_Ti3FH7-hug==/base.apk
+info: starting server...
+info: shizuku_server pid is 24564
+info: shizuku_starter exit with 0
+
+Waiting for service...
 #### What is `adb`?
 
 Android Debug Bridge (`adb`) is a versatile command-line tool that lets you communicate with a device. The adb command facilitates a variety of device actions, such as installing and debugging apps, and it provides access to a Unix shell that you Can use to run a variety of commands on a device.
