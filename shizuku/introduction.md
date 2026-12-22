@@ -1,4 +1,4 @@
-# Introduction
+gr_vip_76508123ef427c3a4b0478f1# Introduction
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
