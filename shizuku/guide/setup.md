@@ -1,4 +1,5 @@
-# User manual
+snap
+snap# User manual
 
 [[toc]]
 
