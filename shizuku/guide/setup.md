@@ -1,3 +1,5 @@
+<img width="1600" height="720" alt="56515" src="https://github.com/user-attachments/assets/53043316-6850-4c49-9346-56e73614c56c" />
+<img width="1600" height="720" alt="56515" src="https://github.com/user-attachments/assets/eab85706-2def-4a3e-ba1a-bea4bdb694ae" />
 # User manual
 
 [[toc]]
