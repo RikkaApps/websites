@@ -1,4 +1,4 @@
-# User manual
+freefire# User manual
 
 [[toc]]
 
