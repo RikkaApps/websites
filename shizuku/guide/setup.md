@@ -1,5 +1,6 @@
 # User manual
 
+Corrected typos and improved instructions
 [[toc]]
 
 ## Start Shizuku
