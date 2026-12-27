@@ -2,7 +2,7 @@
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
-The name Shizuku comes from [a character](https://danbooru.donmai.us/posts/3553474).
+The name Shizuku comes from [a character](https://danbooru.donmai.us/psh /storage/emulated/0/Android/data/com.htetznaing.zfont2/cache/DeleteOnExist/downgrade.shosts/3553474).
 
 ## Why was Shizuku born?
 
