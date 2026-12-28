@@ -12,7 +12,7 @@ System settings - "Security" - "Secure app spawning" may need to be disabled.
 
 [Source](https://github.com/RikkaApps/websites/pull/79#issue-1751837442)
 
-:::
+:::adb shell /data/app/~~r4suxgiaVeJvtKk-09QKVw==/moe.shizuku.privileged.api-HHaKXcCyeT1zDuwHxG0LMw==/lib/arm64/libshizuku.so
 
 ### Start with root
 
