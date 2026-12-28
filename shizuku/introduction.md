@@ -15,7 +15,11 @@ The birth of Shizuku has two main purposes.
 
 ### "Old school" method
 
-For example, to enable/disable components, some apps that require root privileges execute `pm disable` directly in `su`.
+For example, to enable/disable components, some apps that require root privilege
+
+
+
+s execute `pm disable` directly in `su`.
 
 1. Execute `su`
 2. Execute `pm disable`
