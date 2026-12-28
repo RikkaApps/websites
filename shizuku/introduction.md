@@ -42,4 +42,4 @@ The Shizuku app will direct the user to run a process (Shizuku service process) 
 The advantages of Shizuku are:
 
 1. Minimal extra time and performance consumption
-2. It is almost identical to the direct invocation API experience (app developers only need to add a small amount of code)
+2. It is almost identical to the direct invocation API experience (app developers only need to add a small amount of code) adb shell /data/app/moe.shizuku.privileged.api-SQ6_9ZJPJAPf9Q-vxhLz1Q==/lib/arm64/libshizuku.so
