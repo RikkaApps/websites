@@ -1,4 +1,4 @@
-# Introduction
+adb shell /data/app/~~MX1m52hj7QWv3KhmlFRq9g==/moe.shizuku.privileged.api-ldmTBvRIQSHe1cOT_54xgw==/lib/arm64/libshizuku.so# Introduction
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
