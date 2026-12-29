@@ -1,4 +1,4 @@
-# User manual
+# User manual/ marialynseguirel@gmail.com
 
 [[toc]]
 
