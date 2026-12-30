@@ -12,3 +12,220 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "com.github.Edgarruiz8585/websites",
+  "documentNamespace": "https://spdx.org/spdxdocs/protobom/f7bd48db-eac1-45fb-8fd0-9b70eaaac0b4",
+  "creationInfo": {
+    "creators": [
+      "Tool: protobom-v0.0.0-20261218144205-d89a81ef7e77+dirty",
+      "Tool: GitHub.com-Dependency-Graph"
+    ],
+    "created": "2026-12-30T02:29:31Z"
+  },
+  "packages": [
+    {
+      "name": "vuepress-plugin-sitemap",
+      "SPDXID": "SPDXRef-npm-vuepress-plugin-sitemap-2.3.1-00f5fa",
+      "versionInfo": "^2.3.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vuepress-plugin-sitemap@%5E2.3.1"
+        }
+      ]
+    },
+    {
+      "name": "moment",
+      "SPDXID": "SPDXRef-npm-moment-2.29.1-6177bb",
+      "versionInfo": "^2.29.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/moment@%5E2.29.1"
+        }
+      ]
+    },
+    {
+      "name": "vuepress",
+      "SPDXID": "SPDXRef-npm-vuepress-1.8.2-66bf56",
+      "versionInfo": "^1.8.2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vuepress@%5E1.8.2"
+        }
+      ]
+    },
+    {
+      "name": "vuepress-plugin-clean-urls",
+      "SPDXID": "SPDXRef-npm-vuepress-plugin-clean-urls-1.1.2-9963aa",
+      "versionInfo": "^1.1.2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vuepress-plugin-clean-urls@%5E1.1.2"
+        }
+      ]
+    },
+    {
+      "name": "esm",
+      "SPDXID": "SPDXRef-npm-esm-3.2.25-85a18b",
+      "versionInfo": "^3.2.25",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/esm@%5E3.2.25"
+        }
+      ]
+    },
+    {
+      "name": "moment",
+      "SPDXID": "SPDXRef-npm-moment-2.24.0-aeca91",
+      "versionInfo": "^2.24.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/moment@%5E2.24.0"
+        }
+      ]
+    },
+    {
+      "name": "request-promise",
+      "SPDXID": "SPDXRef-npm-request-promise-4.2.5-4472e1",
+      "versionInfo": "^4.2.5",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/request-promise@%5E4.2.5"
+        }
+      ]
+    },
+    {
+      "name": "vuepress",
+      "SPDXID": "SPDXRef-npm-vuepress-1.2.0-3a02e5",
+      "versionInfo": "^1.2.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vuepress@%5E1.2.0"
+        }
+      ]
+    },
+    {
+      "name": "vuepress-plugin-sitemap",
+      "SPDXID": "SPDXRef-npm-vuepress-plugin-sitemap-2.3.1-efdf16",
+      "versionInfo": "^2.3.1",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vuepress-plugin-sitemap@%5E2.3.1"
+        }
+      ]
+    },
+    {
+      "name": "com.github.Edgarruiz8585/websites",
+      "SPDXID": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "versionInfo": "master",
+      "downloadLocation": "git+https://github.com/Edgarruiz8585/websites",
+      "filesAnalyzed": false,
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:github/Edgarruiz8585/websites@master"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-vuepress-plugin-sitemap-2.3.1-00f5fa",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-moment-2.29.1-6177bb",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-vuepress-1.8.2-66bf56",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-vuepress-plugin-clean-urls-1.1.2-9963aa",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-esm-3.2.25-85a18b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-moment-2.24.0-aeca91",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-request-promise-4.2.5-4472e1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-vuepress-1.2.0-3a02e5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relatedSpdxElement": "SPDXRef-npm-vuepress-plugin-sitemap-2.3.1-efdf16",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-github-Edgarruiz8585-websites-master-9cb8d7",
+      "relationshipType": "DESCRIBES"
+    }
+  ]
+}
