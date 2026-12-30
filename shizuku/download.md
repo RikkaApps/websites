@@ -1,4 +1,4 @@
-# Download
+# A7Download
 
 [Google Play](https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api)
 
