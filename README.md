@@ -1,4 +1,6 @@
----
+
+
+[![codeql](https://github.com/vuepress/core/actions/workflows/codeql.yml/badge.svg)](https://github.com/vuepress/core/actions/workflows/codeql.yml(https://github.com/vuepress/core/actions/workflows/codeql.yml/badge.svg)]([![codeql](https://github.com/vuepress/core/actions/workflows/codeql.yml/badge.svg)](https://github.com/vuepress/core/actions/workflows/codeql.yml)---
 home: true
 heroImage: /logo.png
 actionText: Download
