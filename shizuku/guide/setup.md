@@ -1,3 +1,8 @@
+Cho
+ako card
+sin
+niya
+Fanny
 # User manual
 
 [[toc]]
