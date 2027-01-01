@@ -2,7 +2,7 @@
 
 [[toc]]
 
-## Start Shizuku
+start Shizuku
 
 Shizuku supports startup in the following three ways.
 
