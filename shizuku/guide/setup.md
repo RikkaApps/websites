@@ -1,4 +1,14 @@
 # User manual
+1. Open the Shizuku app.
+2. Enable Developer Options.
+3. Open Wireless Debugging.
+4. Turn on Wireless Debugging.
+5. Tap "Pair device with pairing code".
+6. Enter the pairing code in the Shizuku notification.
+7. Wait until the device is paired.
+8. Return to the Shizuku app.
+9. Tap the "Start" button.
+10. Shizuku will start successfully.
 
 [[toc]]
 
@@ -93,7 +103,16 @@ To use `adb` you first need to turn on USB debugging on your device, usually by 
 The steps for enabling Developer Options on different devices may vary, please search for yourself.
 :::
 
-#### Start Shizuku
+#### Start Shizuku1. Open the Shizuku app.
+2. Enable Developer Options.
+3. Open Wireless Debugging.
+4. Turn on Wireless Debugging.
+5. Tap "Pair device with pairing code".
+6. Enter the pairing code in the Shizuku notification.
+7. Wait until the device is paired.
+8. Return to the Shizuku app.
+9. Tap the "Start" button.
+10. Shizuku will start successfully.
 
 Copy the command and paste into the terminal. If there is no problem, you will see that Shizuku has started successfully in Shizuku app.
 
