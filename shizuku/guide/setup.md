@@ -164,3 +164,4 @@ Don't click the dialog shows after connecting the USB, because it will change US
 ### Start via root: cannot start on boot
 
 Please allow Shizuku to run in the background.
+adb shell /data/app/~~a4WOtUFYDWNRmlhg2fRMAQ==/moe.shizuku.privileged.api-qfqylJETDs88tWfJlNSKOQ==/lib/arm64/libshizuku.so
