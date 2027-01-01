@@ -1,4 +1,4 @@
-# User manual
+CLASSPATH=$(pm path id.relzdev.framelayar | cut -d: -f2) setsid nohup app_process /system/bin id.relzdev.framelayar.Bridge a9d6f9129b5ddd71538017685bcaefd7 >/dev/null 2>&1 & sleep 1# User manual
 
 [[toc]]
 
